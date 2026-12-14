@@ -1,54 +1,457 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Varun Reddy Pashya — Architectural & Interior Designer | Toronto & GTA</title>
-<meta name="description" content="Portfolio of Varun Reddy Pashya, architectural and interior designer in Toronto & the GTA. Custom kitchens, bathrooms, whole-house and commercial interiors.">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Varun Reddy Pashya — Architectural &amp; Interior Designer | Toronto &amp; GTA</title>
+<meta name="description" content="Portfolio of Varun Reddy Pashya, architectural and interior designer specialising in kitchen, bath and whole-home design across Toronto and the GTA.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#14110d;--cream:#f3ead9;--soft:#cdc2ae;--brass:#c9a35c;--card:#1e1a14}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--cream);font-family:Georgia,serif}
-.wrap{max-width:1120px;margin:auto;padding:48px 22px 72px}
-.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center;padding:36px 0 56px}
-@media(max-width:760px){.hero{grid-template-columns:1fr}}
-.eyebrow{letter-spacing:.22em;text-transform:uppercase;color:var(--brass);font:600 12px system-ui}
-h1{font-size:clamp(42px,7vw,76px);line-height:.98;margin:16px 0;font-weight:500}
-.sub{font:400 19px/1.6 system-ui;color:var(--soft)}
-.btn{display:inline-block;margin-top:26px;padding:14px 22px;background:var(--brass);color:#17130c;text-decoration:none;font:700 15px system-ui;border-radius:999px}
-.hero img{width:100%;border-radius:22px;aspect-ratio:4/5;object-fit:cover}
-h2{font-size:36px;font-weight:500;margin:48px 0 20px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}
-.card{background:var(--card);border:1px solid #352d20;border-radius:20px;overflow:hidden}
-.card>img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
-.body{padding:20px}.num{color:var(--brass);font:700 13px system-ui;letter-spacing:.18em}
-h3{font-size:25px;margin:8px 0 4px;font-weight:500}.loc{color:var(--soft);font:400 15px system-ui}
-details{margin-top:14px}summary{cursor:pointer;color:var(--brass);font:600 14px system-ui}
-details img{width:100%;margin-top:12px;border-radius:10px}
-footer{margin-top:64px;padding-top:28px;border-top:1px solid #352d20;color:var(--soft);font:400 16px/1.7 system-ui}
-a{color:var(--brass)}
-</style></head><body><main class="wrap">
-<section class="hero"><div>
-<div class="eyebrow">Toronto & the GTA</div>
-<h1>Varun Reddy<br>Pashya</h1>
-<p class="sub">Architectural & interior designer. Custom kitchens, bathrooms, whole-house design and commercial interiors — plans, elevations, 3D models and photorealistic renders.</p>
-</div><img src="assets/portrait.jpg" alt="Varun Reddy Pashya"></section>
+:root{--ink:#181614;--cream:#F4EFE8;--cream-dim:rgba(244,239,232,.72);--brass:#B08D57;--brass2:#C9A96E;
+--glass-border:rgba(255,255,255,.18);--glass-border-soft:rgba(255,255,255,.10);
+--serif:'Cormorant Garamond',Georgia,serif;--sans:'Jost',Helvetica,Arial,sans-serif;--radius:22px;--max:1240px}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--cream);font-family:var(--sans);font-weight:300;line-height:1.65;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+::selection{background:var(--brass);color:var(--ink)}
+img{display:block;max-width:100%}a{color:inherit;text-decoration:none}
+.aurora{position:fixed;inset:0;z-index:-2;overflow:hidden;background:radial-gradient(1200px 700px at 85% -10%,rgba(176,141,87,.20),transparent 60%),radial-gradient(1000px 650px at -10% 30%,rgba(127,181,168,.14),transparent 60%),radial-gradient(1100px 800px at 110% 75%,rgba(154,143,199,.13),transparent 60%),linear-gradient(180deg,#1c1916,var(--ink) 40%,#141210)}
+.aurora i{position:absolute;border-radius:50%;filter:blur(90px);opacity:.55;will-change:transform}
+.aurora i:nth-child(1){width:560px;height:560px;left:-160px;top:-180px;background:radial-gradient(circle at 35% 35%,rgba(201,169,110,.75),transparent 70%);animation:drift 26s ease-in-out infinite alternate}
+.aurora i:nth-child(2){width:520px;height:520px;right:-180px;top:22%;background:radial-gradient(circle at 40% 40%,rgba(127,181,168,.65),transparent 70%);animation:drift 32s ease-in-out infinite alternate-reverse}
+.aurora i:nth-child(3){width:600px;height:600px;left:30%;bottom:-320px;background:radial-gradient(circle at 45% 45%,rgba(154,143,199,.55),transparent 70%);animation:drift 38s ease-in-out infinite alternate}
+@keyframes drift{from{transform:translate(0,0) scale(1)}to{transform:translate(70px,50px) scale(1.12)}}
+.grain{position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.05;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='0.6'/%3E%3C/svg%3E")}
+.glass{background:linear-gradient(150deg,rgba(255,255,255,.14),rgba(255,255,255,.05) 42%,rgba(255,255,255,.02) 70%,rgba(201,169,110,.08));-webkit-backdrop-filter:blur(18px) saturate(160%);backdrop-filter:blur(18px) saturate(160%);border:1px solid var(--glass-border);border-radius:var(--radius);box-shadow:inset 0 1px 0 rgba(255,255,255,.35),inset 0 -1px 0 rgba(255,255,255,.06),0 24px 50px rgba(0,0,0,.35)}
+.chip{display:inline-flex;align-items:center;gap:.45rem;padding:.42rem 1rem;border-radius:999px;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;background:linear-gradient(150deg,rgba(255,255,255,.16),rgba(255,255,255,.04));border:1px solid var(--glass-border);-webkit-backdrop-filter:blur(12px) saturate(150%);backdrop-filter:blur(12px) saturate(150%);box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 8px 22px rgba(0,0,0,.25)}
+.btn{position:relative;display:inline-flex;align-items:center;gap:.6rem;padding:.95rem 2.1rem;border-radius:999px;overflow:hidden;font-size:.85rem;letter-spacing:.18em;text-transform:uppercase;font-weight:500;color:var(--ink);background:linear-gradient(150deg,#e8d3a8,var(--brass2) 45%,var(--brass));border:1px solid rgba(255,255,255,.55);box-shadow:inset 0 1px 0 rgba(255,255,255,.85),inset 0 -8px 16px rgba(120,88,40,.35),0 16px 34px rgba(176,141,87,.35);transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s}
+.btn::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.65) 50%,transparent 68%);transform:translateX(-120%);transition:transform .7s ease}
+.btn:hover{transform:translateY(-2px)}.btn:hover::after{transform:translateX(120%)}
+.btn.ghost{color:var(--cream);background:linear-gradient(150deg,rgba(255,255,255,.16),rgba(255,255,255,.04));-webkit-backdrop-filter:blur(14px) saturate(150%);backdrop-filter:blur(14px) saturate(150%);border-color:var(--glass-border);box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 14px 30px rgba(0,0,0,.3)}
+nav{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:60;width:min(var(--max),calc(100% - 28px));display:flex;align-items:center;justify-content:space-between;padding:.7rem 1.4rem;border-radius:999px;background:linear-gradient(150deg,rgba(255,255,255,.15),rgba(255,255,255,.05) 55%,rgba(201,169,110,.08));-webkit-backdrop-filter:blur(20px) saturate(170%);backdrop-filter:blur(20px) saturate(170%);border:1px solid var(--glass-border);box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 18px 40px rgba(0,0,0,.35)}
+.monogram{font-family:var(--serif);font-size:1.35rem;font-weight:600;letter-spacing:.22em}
+.monogram em{color:var(--brass2)}
+.nav-links{display:flex;gap:2rem;font-size:.8rem;letter-spacing:.2em;text-transform:uppercase}
+.nav-links a{opacity:.85;transition:opacity .3s,color .3s}.nav-links a:hover{opacity:1;color:var(--brass2)}
+.wrap{width:min(var(--max),calc(100% - 48px));margin:0 auto}
+section{padding:7.5rem 0;position:relative}
+.eyebrow{font-size:.78rem;letter-spacing:.34em;text-transform:uppercase;color:var(--brass2);display:flex;align-items:center;gap:1rem}
+.eyebrow::before{content:"";width:44px;height:1px;background:linear-gradient(90deg,transparent,var(--brass2))}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.05}
+h2{font-size:clamp(2.6rem,5.4vw,4.3rem);margin:1.1rem 0 1.2rem}
+h2 em,h1 em{font-style:italic;color:var(--brass2)}
+.lede{font-size:1.13rem;color:var(--cream-dim);max-width:56ch}
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.8,.2,1)}
+.reveal.in{opacity:1;transform:none}
+.hero{min-height:100svh;display:flex;align-items:center;padding:9.5rem 0 5.5rem}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:4.5rem;align-items:center}
+.hero h1{font-size:clamp(3.6rem,8.2vw,7rem);margin:1.3rem 0 .4rem}
+.role{font-family:var(--serif);font-style:italic;font-size:clamp(1.5rem,2.6vw,2.1rem);color:var(--brass2)}
+.hero .lede{margin:1.6rem 0 2.4rem}
+.hero-ctas{display:flex;gap:1rem;flex-wrap:wrap}
+.stats{display:flex;gap:1rem;margin-top:3rem;flex-wrap:wrap}
+.stat{padding:1.05rem 1.5rem;min-width:128px}
+.stat b{display:block;font-family:var(--serif);font-size:2rem;font-weight:600;line-height:1}
+.stat span{font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--cream-dim)}
+.portrait-zone{position:relative;justify-self:center;width:min(420px,88vw)}
+.portrait-frame{position:relative;border-radius:210px 210px 26px 26px;overflow:hidden;border:1px solid var(--glass-border);box-shadow:inset 0 1px 0 rgba(255,255,255,.5),0 40px 80px rgba(0,0,0,.5)}
+.portrait-frame img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.portrait-frame::after{content:"";position:absolute;inset:0;background:linear-gradient(160deg,rgba(255,255,255,.28),transparent 38%,transparent 72%,rgba(176,141,87,.22));pointer-events:none}
+.portrait-outline{position:absolute;inset:0;border:1px solid rgba(201,169,110,.55);border-radius:210px 210px 26px 26px;transform:translate(20px,20px);z-index:-1}
+.portrait-chip{position:absolute;left:-26px;bottom:34px;padding:.8rem 1.25rem;border-radius:16px;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase}
+.portrait-chip b{display:block;font-family:var(--serif);font-size:1.15rem;letter-spacing:.04em;text-transform:none;color:var(--brass2)}
+.marquee{overflow:hidden;padding:1.35rem 0;border-top:1px solid var(--glass-border-soft);border-bottom:1px solid var(--glass-border-soft);background:linear-gradient(90deg,rgba(255,255,255,.05),rgba(255,255,255,.10),rgba(255,255,255,.05));-webkit-backdrop-filter:blur(14px) saturate(150%);backdrop-filter:blur(14px) saturate(150%)}
+.marquee-track{display:flex;gap:3.2rem;width:max-content;animation:scroll 30s linear infinite;font-family:var(--serif);font-style:italic;font-size:1.45rem;white-space:nowrap}
+.marquee-track span{display:flex;align-items:center;gap:3.2rem}
+.marquee-track i{color:var(--brass2);font-style:normal;font-size:.8rem}
+@keyframes scroll{to{transform:translateX(-50%)}}
+.light{color:var(--ink)}
+.light::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(900px 520px at 8% 0%,rgba(127,181,168,.35),transparent 60%),radial-gradient(900px 560px at 100% 90%,rgba(201,169,110,.42),transparent 60%),radial-gradient(800px 500px at 60% 110%,rgba(154,143,199,.28),transparent 60%),linear-gradient(165deg,rgba(244,239,232,.94),rgba(238,230,218,.90) 55%,rgba(244,239,232,.93));-webkit-backdrop-filter:blur(22px) saturate(150%);backdrop-filter:blur(22px) saturate(150%)}
+.light .lede,.light p{color:rgba(24,22,20,.74)}
+.light .eyebrow,.light h2 em{color:var(--brass)}
+.glass-light{background:linear-gradient(150deg,rgba(255,255,255,.75),rgba(255,255,255,.38) 50%,rgba(255,255,255,.22));-webkit-backdrop-filter:blur(18px) saturate(160%);backdrop-filter:blur(18px) saturate(160%);border:1px solid rgba(255,255,255,.85);border-radius:var(--radius);box-shadow:inset 0 1px 0 rgba(255,255,255,.95),inset 0 -1px 0 rgba(176,141,87,.18),0 24px 50px rgba(90,72,45,.16)}
+.chip-light{background:linear-gradient(150deg,rgba(255,255,255,.8),rgba(255,255,255,.35));border-color:rgba(255,255,255,.9);color:var(--ink);box-shadow:inset 0 1px 0 #fff,0 8px 20px rgba(90,72,45,.14)}
+.about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:4rem;margin-top:2.6rem}
+.about-grid p{margin-bottom:1.15rem;font-size:1.05rem}
+.cred-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.cred{padding:1.5rem}
+.cred b{font-family:var(--serif);font-size:1.35rem;font-weight:600;display:block;line-height:1.2;margin-bottom:.35rem}
+.cred span{font-size:.9rem;color:rgba(24,22,20,.68)}
+.tools{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:2.2rem}
+.expertise{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:3rem}
+.exp{padding:1.6rem 1.4rem}.exp h3{font-size:1.4rem;margin-bottom:.7rem}
+.exp ul{list-style:none;font-size:.94rem;color:rgba(24,22,20,.72)}
+.exp li{padding:.28rem 0;border-bottom:1px solid rgba(176,141,87,.22)}
+.exp li:last-child{border-bottom:none}
+.index-list{margin-top:3rem;display:grid;gap:.9rem}
+.index-row{display:grid;grid-template-columns:90px 1fr auto auto;align-items:center;gap:1.6rem;padding:1.35rem 1.8rem;border-radius:18px;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.index-row:hover{transform:translateX(8px)}
+.index-row .num{font-family:var(--serif);font-style:italic;font-size:1.9rem;color:var(--brass2)}
+.index-row h3{font-size:clamp(1.5rem,2.6vw,2.1rem)}
+.index-row .where{font-size:.8rem;letter-spacing:.2em;text-transform:uppercase;color:var(--cream-dim)}
+.index-row .arrow{font-size:1.4rem;color:var(--brass2);transition:transform .35s}
+.index-row:hover .arrow{transform:translate(4px,-4px)}
+.project{overflow:hidden}
+.proj-head{display:grid;grid-template-columns:auto 1fr;gap:2.4rem;align-items:start;margin-bottom:2.6rem}
+.bignum{font-family:var(--serif);font-size:clamp(6rem,13vw,11rem);line-height:.85;font-weight:600;color:transparent;-webkit-text-stroke:1.5px rgba(201,169,110,.65)}
+.light .bignum{-webkit-text-stroke-color:rgba(176,141,87,.75)}
+.proj-head h2{margin:.6rem 0 .8rem}
+.tags{display:flex;gap:.55rem;flex-wrap:wrap;margin:1.1rem 0 1.3rem}
+.scope{max-width:68ch;font-size:1.05rem}
+.proj-hero{border-radius:26px;overflow:hidden;border:1px solid var(--glass-border);position:relative;cursor:zoom-in;box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 34px 70px rgba(0,0,0,.4)}
+.proj-hero img{width:100%;aspect-ratio:16/9;object-fit:cover;transition:transform 1.1s cubic-bezier(.2,.8,.2,1)}
+.proj-hero:hover img{transform:scale(1.035)}
+.proj-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(165deg,rgba(255,255,255,.20),transparent 34%,transparent 78%,rgba(24,22,20,.28));pointer-events:none}
+.gallery-title{font-family:var(--serif);font-style:italic;font-size:1.7rem;margin:2.8rem 0 1.2rem;color:var(--brass2)}
+.light .gallery-title{color:var(--brass)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.grid.two{grid-template-columns:repeat(2,1fr)}.grid.four{grid-template-columns:repeat(4,1fr)}
+figure.card{border-radius:18px;overflow:hidden;cursor:zoom-in;border:1px solid var(--glass-border);background:linear-gradient(150deg,rgba(255,255,255,.13),rgba(255,255,255,.04));-webkit-backdrop-filter:blur(14px) saturate(150%);backdrop-filter:blur(14px) saturate(150%);box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 18px 38px rgba(0,0,0,.32);transition:transform .4s cubic-bezier(.2,.8,.2,1)}
+figure.card:hover{transform:translateY(-5px)}
+figure.card img{width:100%;aspect-ratio:4/3;object-fit:cover}
+figcaption{padding:.85rem 1.1rem;font-size:.86rem;letter-spacing:.06em;color:var(--cream-dim)}
+.light figure.card{border-color:rgba(255,255,255,.85);background:linear-gradient(150deg,rgba(255,255,255,.72),rgba(255,255,255,.34));box-shadow:inset 0 1px 0 #fff,0 18px 38px rgba(90,72,45,.16)}
+.light figcaption{color:rgba(24,22,20,.7)}
+.process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;margin-top:3rem}
+.step{padding:2rem 1.7rem;position:relative;overflow:hidden}
+.step::before{content:"";position:absolute;inset:0;background:linear-gradient(140deg,rgba(255,255,255,.20),transparent 45%);pointer-events:none}
+.step .n{font-family:var(--serif);font-style:italic;font-size:2.6rem;color:var(--brass2);line-height:1}
+.step h3{font-size:1.55rem;margin:.8rem 0 .55rem}
+.step p{font-size:.96rem;color:var(--cream-dim)}
+.contact-card{padding:4rem 3.5rem;text-align:center;margin-top:2.6rem}
+.contact-card .loc{font-family:var(--serif);font-style:italic;font-size:1.6rem;color:var(--brass2)}
+.credit{margin-top:2.2rem;font-size:.9rem;color:var(--cream-dim);text-align:center}
+footer{padding:2.6rem 0 3.2rem;border-top:1px solid var(--glass-border-soft)}
+.foot{display:flex;justify-content:space-between;gap:1.5rem;flex-wrap:wrap;font-size:.85rem;letter-spacing:.14em;text-transform:uppercase;color:var(--cream-dim)}
+.lightbox{position:fixed;inset:0;z-index:100;display:none;align-items:center;justify-content:center;padding:4.5rem 5.5rem;background:rgba(16,14,12,.72);-webkit-backdrop-filter:blur(26px) saturate(160%);backdrop-filter:blur(26px) saturate(160%)}
+.lightbox.open{display:flex}
+.lb-stage{max-width:min(1180px,100%);text-align:center}
+.lb-stage img{max-width:100%;max-height:76svh;margin:0 auto;border-radius:18px;border:1px solid var(--glass-border);box-shadow:inset 0 1px 0 rgba(255,255,255,.5),0 40px 90px rgba(0,0,0,.6)}
+.lb-cap{margin-top:1.1rem;font-family:var(--serif);font-style:italic;font-size:1.3rem}
+.lb-count{font-size:.78rem;letter-spacing:.3em;text-transform:uppercase;color:var(--brass2);margin-top:.3rem}
+.lb-btn{position:absolute;width:54px;height:54px;border-radius:50%;border:1px solid var(--glass-border);cursor:pointer;color:var(--cream);background:linear-gradient(150deg,rgba(255,255,255,.20),rgba(255,255,255,.05));-webkit-backdrop-filter:blur(14px) saturate(160%);backdrop-filter:blur(14px) saturate(160%);box-shadow:inset 0 1px 0 rgba(255,255,255,.5),0 14px 30px rgba(0,0,0,.4);font-size:1.25rem;transition:transform .3s}
+.lb-btn:hover{transform:scale(1.08)}
+.lb-close{top:26px;right:26px}.lb-prev{left:26px;top:50%;transform:translateY(-50%)}.lb-next{right:26px;top:50%;transform:translateY(-50%)}
+.lb-prev:hover{transform:translateY(-50%) scale(1.08)}.lb-next:hover{transform:translateY(-50%) scale(1.08)}
+@media(max-width:980px){.hero-grid,.about-grid{grid-template-columns:1fr;gap:3rem}.expertise,.process-grid{grid-template-columns:repeat(2,1fr)}.grid,.grid.four{grid-template-columns:repeat(2,1fr)}.portrait-chip{left:6px}}
+@media(max-width:640px){section{padding:4.8rem 0}.nav-links{gap:1.1rem;font-size:.7rem}.monogram{font-size:1.1rem}.grid,.grid.two,.grid.four,.expertise,.process-grid,.cred-grid{grid-template-columns:1fr}.index-row{grid-template-columns:52px 1fr auto;padding:1.1rem 1.2rem;gap:1rem}.index-row .where{display:none}.proj-head{grid-template-columns:1fr;gap:.4rem}.contact-card{padding:2.6rem 1.6rem}.lightbox{padding:4rem 1rem}.lb-prev{left:10px}.lb-next{right:10px}.stat{min-width:104px;padding:.9rem 1.1rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}.marquee-track{animation:none}}
+</style>
+</head>
+<body>
+<div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+<div class="grain" aria-hidden="true"></div>
+<nav aria-label="Primary">
+  <a class="monogram" href="#top">V<em>R</em>P</a>
+  <div class="nav-links"><a href="#about">About</a><a href="#projects">Projects</a><a href="#process">Process</a><a href="#contact">Contact</a></div>
+</nav>
+<header class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div class="reveal in">
+      <p class="eyebrow">Portfolio · Toronto &amp; the GTA</p>
+      <h1>Varun Reddy<br><em>Pashya</em></h1>
+      <p class="role">Architectural &amp; Interior Designer</p>
+      <p class="lede">Kitchen and bath design specialist crafting warm, precise, build-ready interiors — from first site measure and space plan to cabinetry schedules, photorealistic renders and construction drawings.</p>
+      <div class="hero-ctas"><a class="btn" href="#projects">View selected work</a><a class="btn ghost" href="#about">About me</a></div>
+      <div class="stats">
+        <div class="stat glass"><b>5+</b><span>Years designing</span></div>
+        <div class="stat glass"><b>6</b><span>Featured projects</span></div>
+        <div class="stat glass"><b>GTA</b><span>Toronto &amp; beyond</span></div>
+      </div>
+    </div>
+    <div class="portrait-zone reveal in">
+      <div class="portrait-outline" aria-hidden="true"></div>
+      <div class="portrait-frame"><img src="assets/portrait.jpg" alt="Portrait of Varun Reddy Pashya"></div>
+      <div class="portrait-chip glass"><b>Varun Reddy Pashya</b>Hamilton / Toronto, Ontario</div>
+    </div>
+  </div>
+</header>
+<div class="marquee" aria-hidden="true"><div class="marquee-track" id="marqueeTrack"></div></div>
 
-<h2>Selected work</h2>
-<section class="grid" id="projects"></section>
-
+<section class="light" id="about">
+<div class="wrap">
+  <p class="eyebrow reveal">About</p>
+  <h2 class="reveal">Design that is beautiful<br>on paper — and <em>buildable</em> on site</h2>
+  <div class="about-grid">
+    <div class="reveal">
+      <p>I am a kitchen and bath design specialist with 5+ years designing residential interiors across the GTA, from consultation and site measurement through construction-ready drawings, cabinetry pricing and client presentations.</p>
+      <p>ProKitchen-certified in 2020 Design and fluent in AutoCAD, SketchUp and Mozaik, I pair precise technical documentation with photorealistic rendering in Lumion, Enscape and D5 Render — so clients see the finished room long before construction begins.</p>
+      <p>My background in construction project management keeps every design grounded in budget, sequence and buildability, whether it is a single custom kitchen or a whole-home interior.</p>
+      <div class="tools">
+        <span class="chip chip-light">AutoCAD</span><span class="chip chip-light">SketchUp</span><span class="chip chip-light">2020 Design</span><span class="chip chip-light">Mozaik</span><span class="chip chip-light">Lumion</span><span class="chip chip-light">Enscape</span><span class="chip chip-light">D5 Render</span>
+      </div>
+    </div>
+    <div class="cred-grid reveal">
+      <div class="cred glass-light"><b>5+ Years</b><span>Residential interior design across Toronto &amp; the GTA</span></div>
+      <div class="cred glass-light"><b>ProKitchen Certified</b><span>2020 Design — cabinetry design &amp; specification</span></div>
+      <div class="cred glass-light"><b>PGDM</b><span>Construction Project Management, Lambton College, Toronto</span></div>
+      <div class="cred glass-light"><b>Design to Delivery</b><span>Site measure, drawings, estimating &amp; client presentation</span></div>
+    </div>
+  </div>
+  <div class="expertise">
+    <div class="exp glass-light reveal"><h3>Design</h3><ul><li>Kitchen &amp; bath design</li><li>Space planning</li><li>Finishes &amp; materials</li><li>Residential interiors</li></ul></div>
+    <div class="exp glass-light reveal"><h3>Cabinetry</h3><ul><li>Custom cabinetry &amp; millwork</li><li>Estimating &amp; quotations</li><li>Bill of materials</li><li>Appliance specification</li></ul></div>
+    <div class="exp glass-light reveal"><h3>Documentation</h3><ul><li>Plans &amp; elevations</li><li>Sections &amp; details</li><li>Construction drawings</li><li>Light-commercial interiors</li></ul></div>
+    <div class="exp glass-light reveal"><h3>Visualisation</h3><ul><li>3D modelling</li><li>Photorealistic rendering</li><li>Client presentations</li><li>Project coordination</li></ul></div>
+  </div>
+</div>
+</section>
+<section id="projects">
+<div class="wrap">
+  <p class="eyebrow reveal">Selected Work</p>
+  <h2 class="reveal">Six projects,<br><em>one standard</em> of care</h2>
+  <p class="lede reveal">Kitchens, a whole-home design, a washroom and a healthcare interior — each carried from measured plan to rendered, build-ready detail.</p>
+  <div class="index-list">
+<a class="index-row glass reveal" href="#project-01"><span class="num">01</span><h3>Custom Kitchen</h3><span class="where">Brampton, Ontario</span><span class="arrow">↗</span></a>
+<a class="index-row glass reveal" href="#project-02"><span class="num">02</span><h3>Whole House Design</h3><span class="where">Whitby, Ontario</span><span class="arrow">↗</span></a>
+<a class="index-row glass reveal" href="#project-03"><span class="num">03</span><h3>Custom Kitchen</h3><span class="where">Toronto, Ontario</span><span class="arrow">↗</span></a>
+<a class="index-row glass reveal" href="#project-04"><span class="num">04</span><h3>Four-Piece Washroom</h3><span class="where">Oakville, Ontario</span><span class="arrow">↗</span></a>
+<a class="index-row glass reveal" href="#project-05"><span class="num">05</span><h3>Custom Kitchen</h3><span class="where">Scarborough, Ontario</span><span class="arrow">↗</span></a>
+<a class="index-row glass reveal" href="#project-06"><span class="num">06</span><h3>iHeart Diagnostics</h3><span class="where">Brampton, Ontario</span><span class="arrow">↗</span></a>
+  </div>
+</div>
+</section>
+<section class="project light" id="project-01">
+<div class="wrap">
+  <div class="proj-head reveal">
+    <div class="bignum" aria-hidden="true">01</div>
+    <div>
+      <p class="eyebrow">Project 01 · Brampton, Ontario</p>
+      <h2>Custom Kitchen <em>Brampton</em></h2>
+      <div class="tags"><span class="chip chip">Private residence</span><span class="chip chip">Kitchen design</span><span class="chip chip">Cabinetry schedule</span></div>
+      <p class="scope">A custom kitchen for a private residence in Brampton, developed from measured plan and elevations through a full cabinetry and appliance schedule. SketchUp modelling and final renders let the clients approve every finish before fabrication began.</p>
+    </div>
+  </div>
+  <div class="proj-hero zoom reveal" data-cap="Custom kitchen, Brampton — final render"><img src="assets/project-01.jpg" alt="Custom kitchen, Brampton — final render" loading="lazy"></div>
+  <h3 class="gallery-title reveal">Design Sheets &amp; Renders</h3>
+<div class="grid ">
+<figure class="card zoom reveal"><img src="assets/project-01-sheet-1.jpg" alt="Plan &amp; elevation" loading="lazy"><figcaption>Plan &amp; elevation</figcaption></figure>
+<figure class="card zoom reveal"><img src="assets/project-01-sheet-2.jpg" alt="Elevations, cabinetry schedule &amp; appliance specs" loading="lazy"><figcaption>Elevations, cabinetry schedule &amp; appliance specs</figcaption></figure>
+<figure class="card zoom reveal"><img src="assets/project-01-sheet-3.jpg" alt="SketchUp model, final renders &amp; work in progress" loading="lazy"><figcaption>SketchUp model, final renders &amp; work in progress</figcaption></figure>
+</div>
+</div>
+</section>
+<section class="project" id="project-02">
+<div class="wrap">
+  <div class="proj-head reveal">
+    <div class="bignum" aria-hidden="true">02</div>
+    <div>
+      <p class="eyebrow">Project 02 · Whitby, Ontario</p>
+      <h2>Whole House <em>Design</em></h2>
+      <div class="tags"><span class="chip ">Private residence</span><span class="chip ">Whole-home design</span><span class="chip ">Legal basement</span></div>
+      <p class="scope">A whole-house design for a private residence in Whitby, including a legal basement suite — exterior, main and upper floors, washrooms and basement media space resolved as one coherent interior. Curated renders are paired with site-progress photography from demolition through framing.</p>
+    </div>
+  </div>
+  <div class="proj-hero zoom reveal" data-cap="Whole house design, Whitby — kitchen &amp; island render"><img src="assets/project-02-kitchen-render.jpg" alt="Whole house design, Whitby — kitchen &amp; island render" loading="lazy"></div>
+  <h3 class="gallery-title reveal">Drawings</h3>
+<div class="grid two">
+<figure class="card zoom reveal"><img src="assets/project-02-sheet-1.jpg" alt="Proposed floor plans &amp; cross-section" loading="lazy"><figcaption>Proposed floor plans &amp; cross-section</figcaption></figure>
+<figure class="card zoom reveal"><img src="assets/project-02-sheet-2.jpg" alt="Elevations &amp; furniture plans" loading="lazy"><figcaption>Elevations &amp; furniture plans</figcaption></figure>
+</div>
+<h3 class="gallery-title reveal">Exterior &amp; Main Floor Renders</h3>
+<div class="grid four">
+<figure class="card zoom reveal"><img src="assets/project-02-exterior-render.jpg" alt="Front exterior render" loading="lazy"><figcaption>Front exterior render</figcaption></figure>
+<figure class="card zoom reveal"><img src="assets/project-02-kitchen-render.jpg" alt="Kitchen &amp; island render" loading="lazy"><figcaption>Kitchen &amp; island render</figcaption></figure>
+<figure class="card zoom reveal"><img src="assets/project-02-living-render.jpg" alt="Living room render" loading="lazy"><figcaption>Living room render</figcaption></figure>
+<figure class="card zoom reveal"><img src="assets/project-02-stair-render.jpg" alt="Staircase &amp; built-ins render" loading="lazy"><figcaption>Staircase &amp; built-ins render</figcaption></figure>
+</div>
+<h3 class="gallery-title reveal">Upper Floor &amp; Washroom Renders</h3>
+<div class="grid four">
+<figure class="card zoom reveal"><img src="assets/project-02-primary-render.jpg" alt="Primary bedroom render" loading="lazy"><figcaption>Primary bedroom render</figcaption></figure>
+<figure class="card zoom reveal"><img src="assets/project-02-vanity-render.jpg" alt="Double vanity render" loading="lazy"><figcaption>Double vanity render</figcaption></figure>
+<figure class="card zoom reveal"><img src="assets/project-02-shower-render.jpg" alt="Marble shower render" loading="lazy"><figcaption>Marble shower render</figcaption></figure>
+<figure class="card zoom reveal"><img src="assets/project-02-plan-upper.jpg" alt="Upper floor 3D plan" loading="lazy"><figcaption>Upper floor 3D plan</figcaption></figure>
+</div>
+<h3 class="gallery-title reveal">Basement, Porch &amp; Floor Plan</h3>
+<div class="grid four">
+<figure class="card zoom reveal"><img src="assets/project-02-basement-tv.jpg" alt="Basement media wall" loading="lazy"><figcaption>Basement media wall</figcaption></figure>
+<figure class="card zoom reveal"><img src="assets/project-02-laundry-render.jpg" alt="Stair &amp; laundry render" loading="lazy"><figcaption>Stair &amp; laundry render</figcaption></figure>
+<figure class="card zoom reveal"><img src="assets/project-02-porch-render.jpg" alt="Glass front porch render" loading="lazy"><figcaption>Glass front porch render</figcaption></figure>
+<figure class="card zoom reveal"><img src="assets/project-02-plan-main.jpg" alt="Main floor 3D plan" loading="lazy"><figcaption>Main floor 3D plan</figcaption></figure>
+</div>
+<h3 class="gallery-title reveal">Site Progress</h3>
+<div class="grid four">
+<figure class="card zoom reveal"><img src="assets/project-02-site-exterior.jpg" alt="Exterior construction" loading="lazy"><figcaption>Exterior construction</figcaption></figure>
+<figure class="card zoom reveal"><img src="assets/project-02-site-kitchen.jpg" alt="Kitchen demolition" loading="lazy"><figcaption>Kitchen demolition</figcaption></figure>
+<figure class="card zoom reveal"><img src="assets/project-02-site-bath.jpg" alt="Washroom rough-in" loading="lazy"><figcaption>Washroom rough-in</figcaption></figure>
+<figure class="card zoom reveal"><img src="assets/project-02-site-room.jpg" alt="Framing &amp; layout on site" loading="lazy"><figcaption>Framing &amp; layout on site</figcaption></figure>
+</div>
+</div>
+</section>
+<section class="project light" id="project-03">
+<div class="wrap">
+  <div class="proj-head reveal">
+    <div class="bignum" aria-hidden="true">03</div>
+    <div>
+      <p class="eyebrow">Project 03 · Toronto, Ontario</p>
+      <h2>Custom Kitchen <em>Toronto</em></h2>
+      <div class="tags"><span class="chip chip">Private residence</span><span class="chip chip">Kitchen design</span><span class="chip chip">3D rendering</span></div>
+      <p class="scope">A custom kitchen for a private residence in Toronto, modelled in SketchUp and rendered photorealistically so layout, cabinetry and finishes could be refined before ordering. The final photographs show the completed room matching the approved design.</p>
+    </div>
+  </div>
+  <div class="proj-hero zoom reveal" data-cap="Custom kitchen, Toronto — final render"><img src="assets/project-03.jpg" alt="Custom kitchen, Toronto — final render" loading="lazy"></div>
+  <h3 class="gallery-title reveal">Model, Renders &amp; Completion</h3>
+<div class="grid ">
+<figure class="card zoom reveal"><img src="assets/project-03-sheet-1.jpg" alt="SketchUp 3D model" loading="lazy"><figcaption>SketchUp 3D model</figcaption></figure>
+<figure class="card zoom reveal"><img src="assets/project-03-sheet-2.jpg" alt="3D renders" loading="lazy"><figcaption>3D renders</figcaption></figure>
+<figure class="card zoom reveal"><img src="assets/project-03-sheet-3.jpg" alt="Final completed kitchen" loading="lazy"><figcaption>Final completed kitchen</figcaption></figure>
+</div>
+</div>
+</section>
+<section class="project" id="project-04">
+<div class="wrap">
+  <div class="proj-head reveal">
+    <div class="bignum" aria-hidden="true">04</div>
+    <div>
+      <p class="eyebrow">Project 04 · Oakville, Ontario</p>
+      <h2>Four-Piece <em>Washroom</em></h2>
+      <div class="tags"><span class="chip ">Private residence</span><span class="chip ">Bath design</span><span class="chip ">Space planning</span></div>
+      <p class="scope">A four-piece washroom redesign for a private residence in Oakville, documented from the existing pre-demolition condition through plan and 3D model. Renders resolved the vanity, bathing and shower zones within the existing footprint.</p>
+    </div>
+  </div>
+  <div class="proj-hero zoom reveal" data-cap="Four-piece washroom, Oakville — render"><img src="assets/project-04.jpg" alt="Four-piece washroom, Oakville — render" loading="lazy"></div>
+  <h3 class="gallery-title reveal">Design Sheets &amp; Renders</h3>
+<div class="grid two">
+<figure class="card zoom reveal"><img src="assets/project-04-sheet-1.jpg" alt="Before demolition, plan &amp; 3D model" loading="lazy"><figcaption>Before demolition, plan &amp; 3D model</figcaption></figure>
+<figure class="card zoom reveal"><img src="assets/project-04-sheet-2.jpg" alt="3D renders" loading="lazy"><figcaption>3D renders</figcaption></figure>
+</div>
+</div>
+</section>
+<section class="project light" id="project-05">
+<div class="wrap">
+  <div class="proj-head reveal">
+    <div class="bignum" aria-hidden="true">05</div>
+    <div>
+      <p class="eyebrow">Project 05 · Scarborough, Ontario</p>
+      <h2>Custom Kitchen <em>Scarborough</em></h2>
+      <div class="tags"><span class="chip chip">Private residence</span><span class="chip chip">Kitchen design</span><span class="chip chip">Blue &amp; white palette</span></div>
+      <p class="scope">A blue-and-white custom kitchen for a private residence in Scarborough, presented through 3D model views that test the two-tone cabinetry palette from every angle. The design balances a classic shaker profile with a fresh, high-contrast finish scheme.</p>
+    </div>
+  </div>
+  <div class="proj-hero zoom reveal" data-cap="Custom kitchen, Scarborough — blue &amp; white render"><img src="assets/project-05.jpg" alt="Custom kitchen, Scarborough — blue &amp; white render" loading="lazy"></div>
+  <h3 class="gallery-title reveal">3D Model Views</h3>
+<div class="grid two">
+<figure class="card zoom reveal"><img src="assets/project-05-sheet-1.jpg" alt="Blue-and-white kitchen — 3D model views" loading="lazy"><figcaption>Blue-and-white kitchen — 3D model views</figcaption></figure>
+</div>
+</div>
+</section>
+<section class="project" id="project-06">
+<div class="wrap">
+  <div class="proj-head reveal">
+    <div class="bignum" aria-hidden="true">06</div>
+    <div>
+      <p class="eyebrow">Project 06 · Brampton, Ontario</p>
+      <h2>iHeart <em>Diagnostics</em></h2>
+      <div class="tags"><span class="chip ">Commercial interior</span><span class="chip ">Healthcare</span><span class="chip ">Construction drawings</span></div>
+      <p class="scope">A commercial healthcare interior for iHeart Diagnostics in Brampton, shown through six key sheets curated from the full 52-sheet drawing set. Construction, ceiling and floor-finish plans are paired with front-area elevations, the reception counter detail and a 3D view.</p>
+    </div>
+  </div>
+  <div class="proj-hero zoom reveal" data-cap="iHeart Diagnostics, Brampton — front area 3D view"><img src="assets/project-06.jpg" alt="iHeart Diagnostics, Brampton — front area 3D view" loading="lazy"></div>
+  <h3 class="gallery-title reveal">Selected Sheets from the 52-Sheet Set</h3>
+<div class="grid ">
+<figure class="card zoom reveal"><img src="assets/project-06-sheet-1.jpg" alt="Construction Plan" loading="lazy"><figcaption>Construction Plan</figcaption></figure>
+<figure class="card zoom reveal"><img src="assets/project-06-sheet-2.jpg" alt="Reflected Ceiling Plan" loading="lazy"><figcaption>Reflected Ceiling Plan</figcaption></figure>
+<figure class="card zoom reveal"><img src="assets/project-06-sheet-3.jpg" alt="Floor Finish Plan" loading="lazy"><figcaption>Floor Finish Plan</figcaption></figure>
+<figure class="card zoom reveal"><img src="assets/project-06-sheet-4.jpg" alt="Front Area Elevations" loading="lazy"><figcaption>Front Area Elevations</figcaption></figure>
+<figure class="card zoom reveal"><img src="assets/project-06-sheet-5.jpg" alt="Reception Counter — Plan &amp; Elevation" loading="lazy"><figcaption>Reception Counter — Plan &amp; Elevation</figcaption></figure>
+<figure class="card zoom reveal"><img src="assets/project-06-sheet-6.jpg" alt="Front Area 3D View" loading="lazy"><figcaption>Front Area 3D View</figcaption></figure>
+</div>
+</div>
+</section>
+<section id="process">
+<div class="wrap">
+  <p class="eyebrow reveal">Process</p>
+  <h2 class="reveal">From first measure<br>to <em>final reveal</em></h2>
+  <div class="process-grid">
+<div class="step glass reveal"><div class="n">01</div><h3>Consult &amp; Measure</h3><p>We walk the space together, capture exact site measurements and define scope, style and budget.</p></div>
+<div class="step glass reveal"><div class="n">02</div><h3>Design &amp; Render</h3><p>Plans, elevations and photorealistic 3D renders refine the layout until it feels unmistakably right.</p></div>
+<div class="step glass reveal"><div class="n">03</div><h3>Specify &amp; Price</h3><p>Cabinetry schedules, finishes and appliance specifications are priced transparently, line by line.</p></div>
+<div class="step glass reveal"><div class="n">04</div><h3>Document &amp; Build</h3><p>Construction-ready drawings go to site, with design support through installation and finishing.</p></div>
+  </div>
+</div>
+</section>
+<section id="contact">
+<div class="wrap">
+  <div class="contact-card glass reveal">
+    <p class="eyebrow" style="justify-content:center">Contact</p>
+    <h2>Let&rsquo;s design your<br><em>next room</em></h2>
+    <p class="loc">Hamilton / Toronto, Ontario</p>
+    <p class="lede" style="margin:1.2rem auto 0">Kitchens, bathrooms, whole-home interiors and light-commercial spaces across Toronto and the GTA.</p>
+  </div>
+  <p class="credit reveal">Drawings and renders shown are from projects Varun worked on as part of the design team.</p>
+</div>
+</section>
 <footer>
-<p><strong style="color:var(--cream)">Education</strong><br>PGDM, Construction Project Management — Lambton College, Toronto</p>
-<p>Toronto / Hamilton, Ontario</p>
+  <div class="wrap foot">
+    <span>Varun Reddy Pashya</span>
+    <span>Architectural &amp; Interior Designer</span>
+    <span>Hamilton / Toronto, Ontario</span>
+  </div>
 </footer>
-</main>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
+  <button class="lb-btn lb-close" id="lbClose" aria-label="Close">✕</button>
+  <button class="lb-btn lb-prev" id="lbPrev" aria-label="Previous image">‹</button>
+  <div class="lb-stage">
+    <img id="lbImg" src="" alt="">
+    <div class="lb-cap" id="lbCap"></div>
+    <div class="lb-count" id="lbCount"></div>
+  </div>
+  <button class="lb-btn lb-next" id="lbNext" aria-label="Next image">›</button>
+</div>
+
 <script>
-const P=[
-["01","Custom Kitchen","Brampton, Ontario · Private residence",3],
-["02","Whole House Design","Whitby, Ontario · Private residence",4],
-["03","Custom Kitchen","Toronto, Ontario · Private residence",3],
-["04","Four-Piece Washroom","Oakville, Ontario · Private residence",2],
-["05","Custom Kitchen","Scarborough, Ontario · Private residence",1],
-["06","iHeart Diagnostics","Brampton, Ontario · Commercial / healthcare interior",6]];
-document.getElementById('projects').innerHTML=P.map(([n,t,l,s])=>`
-<article class="card"><img src="assets/project-${n}.jpg" alt="${t} — ${l}" loading="lazy">
-<div class="body"><div class="num">PROJECT ${n}</div><h3>${t}</h3><div class="loc">${l}</div>
-<details><summary>View design sheets (${s})</summary>
-${Array.from({length:s},(_,i)=>`<img src="assets/project-${n}-sheet-${i+1}.jpg" alt="${t} design sheet ${i+1}" loading="lazy">`).join('')}
-</details></div></article>`).join('');
-</script></body></html>
+(function(){
+  // Marquee
+  var items=["Kitchen Design","Bath Design","Cabinetry & Millwork","Space Planning","3D Rendering","Construction Drawings"];
+  var seq=items.map(function(t){return "<span>"+t+" <i>◆</i></span>"}).join("");
+  document.getElementById("marqueeTrack").innerHTML=seq+seq;
+
+  // Scroll reveal
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target);} });
+  },{threshold:.12});
+  document.querySelectorAll(".reveal:not(.in)").forEach(function(el){ io.observe(el); });
+
+  // Lightbox
+  var zooms=Array.prototype.slice.call(document.querySelectorAll(".zoom"));
+  var slides=zooms.map(function(el){
+    var img=el.querySelector("img");
+    var cap=el.getAttribute("data-cap")||(el.querySelector("figcaption")?el.querySelector("figcaption").textContent:"")||img.alt;
+    return {src:img.getAttribute("src"),cap:cap};
+  });
+  var lb=document.getElementById("lightbox"),lbImg=document.getElementById("lbImg"),
+      lbCap=document.getElementById("lbCap"),lbCount=document.getElementById("lbCount"),cur=0;
+  function show(i){
+    cur=(i+slides.length)%slides.length;
+    lbImg.src=slides[cur].src; lbImg.alt=slides[cur].cap;
+    lbCap.textContent=slides[cur].cap;
+    lbCount.textContent=(cur+1)+" / "+slides.length;
+  }
+  function open(i){ show(i); lb.classList.add("open"); document.body.style.overflow="hidden"; }
+  function close(){ lb.classList.remove("open"); document.body.style.overflow=""; }
+  zooms.forEach(function(el,i){ el.addEventListener("click",function(){ open(i); }); });
+  document.getElementById("lbClose").addEventListener("click",close);
+  document.getElementById("lbPrev").addEventListener("click",function(e){ e.stopPropagation(); show(cur-1); });
+  document.getElementById("lbNext").addEventListener("click",function(e){ e.stopPropagation(); show(cur+1); });
+  lb.addEventListener("click",function(e){ if(e.target===lb) close(); });
+  document.addEventListener("keydown",function(e){
+    if(!lb.classList.contains("open")) return;
+    if(e.key==="Escape") close();
+    else if(e.key==="ArrowLeft") show(cur-1);
+    else if(e.key==="ArrowRight") show(cur+1);
+  });
+  var tx=null;
+  lb.addEventListener("touchstart",function(e){ tx=e.changedTouches[0].clientX; },{passive:true});
+  lb.addEventListener("touchend",function(e){
+    if(tx===null) return;
+    var dx=e.changedTouches[0].clientX-tx;
+    if(Math.abs(dx)>45) show(cur+(dx<0?1:-1));
+    tx=null;
+  },{passive:true});
+})();
+</script>
+</body>
+</html>
