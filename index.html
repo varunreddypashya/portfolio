@@ -1,0 +1,54 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Varun Reddy Pashya — Architectural & Interior Designer | Toronto & GTA</title>
+<meta name="description" content="Portfolio of Varun Reddy Pashya, architectural and interior designer in Toronto & the GTA. Custom kitchens, bathrooms, whole-house and commercial interiors.">
+<style>
+:root{--bg:#14110d;--cream:#f3ead9;--soft:#cdc2ae;--brass:#c9a35c;--card:#1e1a14}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--cream);font-family:Georgia,serif}
+.wrap{max-width:1120px;margin:auto;padding:48px 22px 72px}
+.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center;padding:36px 0 56px}
+@media(max-width:760px){.hero{grid-template-columns:1fr}}
+.eyebrow{letter-spacing:.22em;text-transform:uppercase;color:var(--brass);font:600 12px system-ui}
+h1{font-size:clamp(42px,7vw,76px);line-height:.98;margin:16px 0;font-weight:500}
+.sub{font:400 19px/1.6 system-ui;color:var(--soft)}
+.btn{display:inline-block;margin-top:26px;padding:14px 22px;background:var(--brass);color:#17130c;text-decoration:none;font:700 15px system-ui;border-radius:999px}
+.hero img{width:100%;border-radius:22px;aspect-ratio:4/5;object-fit:cover}
+h2{font-size:36px;font-weight:500;margin:48px 0 20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}
+.card{background:var(--card);border:1px solid #352d20;border-radius:20px;overflow:hidden}
+.card>img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.body{padding:20px}.num{color:var(--brass);font:700 13px system-ui;letter-spacing:.18em}
+h3{font-size:25px;margin:8px 0 4px;font-weight:500}.loc{color:var(--soft);font:400 15px system-ui}
+details{margin-top:14px}summary{cursor:pointer;color:var(--brass);font:600 14px system-ui}
+details img{width:100%;margin-top:12px;border-radius:10px}
+footer{margin-top:64px;padding-top:28px;border-top:1px solid #352d20;color:var(--soft);font:400 16px/1.7 system-ui}
+a{color:var(--brass)}
+</style></head><body><main class="wrap">
+<section class="hero"><div>
+<div class="eyebrow">Toronto & the GTA</div>
+<h1>Varun Reddy<br>Pashya</h1>
+<p class="sub">Architectural & interior designer. Custom kitchens, bathrooms, whole-house design and commercial interiors — plans, elevations, 3D models and photorealistic renders.</p>
+</div><img src="assets/portrait.jpg" alt="Varun Reddy Pashya"></section>
+
+<h2>Selected work</h2>
+<section class="grid" id="projects"></section>
+
+<footer>
+<p><strong style="color:var(--cream)">Education</strong><br>PGDM, Construction Project Management — Lambton College, Toronto</p>
+<p>Toronto / Hamilton, Ontario</p>
+</footer>
+</main>
+<script>
+const P=[
+["01","Custom Kitchen","Brampton, Ontario · Private residence",3],
+["02","Whole House Design","Whitby, Ontario · Private residence",4],
+["03","Custom Kitchen","Toronto, Ontario · Private residence",3],
+["04","Four-Piece Washroom","Oakville, Ontario · Private residence",2],
+["05","Custom Kitchen","Scarborough, Ontario · Private residence",1],
+["06","iHeart Diagnostics","Brampton, Ontario · Commercial / healthcare interior",6]];
+document.getElementById('projects').innerHTML=P.map(([n,t,l,s])=>`
+<article class="card"><img src="assets/project-${n}.jpg" alt="${t} — ${l}" loading="lazy">
+<div class="body"><div class="num">PROJECT ${n}</div><h3>${t}</h3><div class="loc">${l}</div>
+<details><summary>View design sheets (${s})</summary>
+${Array.from({length:s},(_,i)=>`<img src="assets/project-${n}-sheet-${i+1}.jpg" alt="${t} design sheet ${i+1}" loading="lazy">`).join('')}
+</details></div></article>`).join('');
+</script></body></html>
