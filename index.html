@@ -137,6 +137,17 @@ footer{padding:2.6rem 0 3.2rem;border-top:1px solid var(--glass-border-soft)}
 .lb-prev:hover{transform:translateY(-50%) scale(1.08)}.lb-next:hover{transform:translateY(-50%) scale(1.08)}
 @media(max-width:980px){.hero-grid,.about-grid{grid-template-columns:1fr;gap:3rem}.expertise,.process-grid{grid-template-columns:repeat(2,1fr)}.grid,.grid.four{grid-template-columns:repeat(2,1fr)}.portrait-chip{left:6px}}
 @media(max-width:640px){section{padding:4.8rem 0}.nav-links{gap:.85rem;font-size:.64rem;letter-spacing:.14em}nav{padding:.65rem 1rem}.monogram{font-size:1.1rem}.grid,.grid.two,.grid.four,.expertise,.process-grid,.cred-grid{grid-template-columns:1fr}.index-row{grid-template-columns:52px 1fr auto;padding:1.1rem 1.2rem;gap:1rem}.index-row .where{display:none}.proj-head{grid-template-columns:1fr;gap:.4rem}.contact-card{padding:2.6rem 1.6rem}.lightbox{padding:4rem 1rem}.lb-prev{left:10px}.lb-next{right:10px}.stat{min-width:104px;padding:.9rem 1.1rem}}
+
+/* Design to Reality comparison */
+.compare{position:relative;border-radius:26px;overflow:hidden;aspect-ratio:16/9;margin-top:2.2rem;border:1px solid rgba(176,141,87,.45);box-shadow:inset 0 1px 0 rgba(255,255,255,.7),0 30px 70px rgba(24,22,20,.28);touch-action:none;user-select:none;-webkit-user-select:none;background:#111}
+.compare img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.compare .cmp-after{clip-path:inset(0 0 0 var(--pos,50%))}
+.compare .cmp-line{position:absolute;top:0;bottom:0;left:var(--pos,50%);width:2px;margin-left:-1px;background:linear-gradient(180deg,transparent,#fff 18%,var(--brass2) 50%,#fff 82%,transparent);box-shadow:0 0 18px rgba(0,0,0,.55);z-index:3}
+.compare .cmp-handle{position:absolute;top:50%;left:var(--pos,50%);transform:translate(-50%,-50%);z-index:4;width:54px;height:54px;border-radius:50%;display:grid;place-items:center;color:var(--cream);font-size:1rem;letter-spacing:.1em;background:linear-gradient(150deg,rgba(38,33,28,.88),rgba(18,16,14,.82));border:1px solid rgba(201,169,110,.75);box-shadow:inset 0 1px 0 rgba(255,255,255,.5),0 14px 34px rgba(0,0,0,.5);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);cursor:ew-resize}
+.compare .cmp-tag{position:absolute;top:16px;z-index:3;padding:.45rem 1rem;border-radius:999px;font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--cream);background:linear-gradient(150deg,rgba(38,33,28,.85),rgba(18,16,14,.78));border:1px solid rgba(201,169,110,.6);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+.compare .cmp-tag.left{left:16px}.compare .cmp-tag.right{right:16px}
+.compare-note{text-align:center;margin-top:1rem;font-family:var(--serif);font-style:italic;font-size:1.15rem;opacity:.75}
+@media(max-width:640px){.compare{aspect-ratio:4/3}.compare .cmp-handle{width:46px;height:46px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}.marquee-track{animation:none}}
 
 .hero{overflow:hidden;isolation:isolate}
@@ -265,7 +276,7 @@ h2.in::after,.contact-card h2::after{transform:scaleX(1)}
       <p class="tagline">Interior Design. <em>Technical Precision.</em> Construction-Ready Results.</p>
       <p class="role">Interior Designer | Kitchen &amp; Bath Specialist | 3D Visualization &amp; Construction Documentation</p>
       <p class="lede">Kitchen and bath design specialist crafting warm, precise, build-ready interiors — from first site measure and space plan to cabinetry schedules, photorealistic renders and construction drawings.</p>
-      <div class="hero-ctas"><a class="btn" href="#projects">View My Projects</a><a class="btn ghost" href="#contact">Discuss a Project</a></div>
+      <div class="hero-ctas"><a class="btn" href="#projects">View My Projects</a><a class="btn ghost" href="#contact">Discuss a Project</a><a class="btn ghost" href="Varun_Reddy_Pashya_Portfolio.pdf" download>Download Portfolio PDF</a></div>
       <div class="stats">
         <div class="stat glass"><b>5+</b><span>Years designing</span></div>
         <div class="stat glass"><b>6</b><span>Featured projects</span></div>
@@ -407,6 +418,14 @@ h2.in::after,.contact-card h2::after{transform:scaleX(1)}
     </div>
   </div>
   <div class="proj-hero cover-trim zoom reveal" data-cap="Custom kitchen, Toronto — final render"><img src="assets/project-03.jpg" alt="Custom kitchen, Toronto — final render" loading="lazy"></div>
+  <h3 class="gallery-title reveal">Design to Reality</h3>
+  <div class="compare reveal" id="compare03" style="--pos:50%" role="slider" aria-label="Compare design render with completed kitchen" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" tabindex="0">
+    <img src="assets/project-03-design-render.jpg" alt="Toronto kitchen — original design render" loading="lazy">
+    <img class="cmp-after" src="assets/project-03-completed.jpg" alt="Toronto kitchen — completed kitchen photograph" loading="lazy">
+    <span class="cmp-tag left">Design Render</span><span class="cmp-tag right">Completed Kitchen</span>
+    <span class="cmp-line" aria-hidden="true"></span><span class="cmp-handle" aria-hidden="true">&#8596;</span>
+  </div>
+  <p class="compare-note reveal">Drag to compare — the approved render, translated into the finished room.</p>
   <h3 class="gallery-title reveal">Model, Renders &amp; Completion</h3>
 <div class="grid ">
 <figure class="card zoom reveal"><img src="assets/project-03-sheet-1.jpg" alt="SketchUp 3D model" loading="lazy"><figcaption>SketchUp 3D model</figcaption></figure>
@@ -466,21 +485,33 @@ h2.in::after,.contact-card h2::after{transform:scaleX(1)}
       <p class="eyebrow">Project 06 · Brampton, Ontario</p>
       <h2>iHeart <em>Diagnostics</em></h2>
       <div class="tags"><span class="chip ">Commercial interior</span><span class="chip ">Healthcare</span><span class="chip ">Construction drawings</span></div>
-      <p class="scope">A commercial healthcare interior for iHeart Diagnostics in Brampton, shown through six key sheets curated from the full 52-sheet drawing set. Construction, ceiling and floor-finish plans are paired with front-area elevations, the reception counter detail and a 3D view.</p>
+      <p class="scope">A commercial healthcare interior for iHeart Diagnostics in Brampton, shown through twelve key sheets selected from the full 52-sheet drawing set. Construction, ceiling and floor-finish plans are paired with front-area elevations, reception and feature-wall millwork, ceiling coordination and construction details.</p>
     </div>
   </div>
   <div class="proj-hero zoom reveal" data-cap="iHeart Diagnostics, Brampton — reception & waiting area"><img src="assets/project-06-render.jpg" alt="iHeart Diagnostics, Brampton — reception and waiting area" loading="lazy"></div>
-  <h3 class="gallery-title reveal">Selected Sheets from the 52-Sheet Set</h3>
+  <h3 class="gallery-title reveal">Plans</h3>
 <div class="grid ">
 <figure class="card zoom reveal"><img src="assets/project-06-sheet-1.jpg" alt="Construction Plan" loading="lazy"><figcaption>Construction Plan</figcaption></figure>
 <figure class="card zoom reveal"><img src="assets/project-06-sheet-2.jpg" alt="Reflected Ceiling Plan" loading="lazy"><figcaption>Reflected Ceiling Plan</figcaption></figure>
 <figure class="card zoom reveal"><img src="assets/project-06-sheet-3.jpg" alt="Floor Finish Plan" loading="lazy"><figcaption>Floor Finish Plan</figcaption></figure>
+</div>
+  <h3 class="gallery-title reveal">Elevations &amp; Millwork</h3>
+<div class="grid ">
 <figure class="card zoom reveal"><img src="assets/project-06-sheet-4.jpg" alt="Front Area Elevations" loading="lazy"><figcaption>Front Area Elevations</figcaption></figure>
 <figure class="card zoom reveal"><img src="assets/project-06-sheet-5.jpg" alt="Reception Counter — Plan &amp; Elevation" loading="lazy"><figcaption>Reception Counter — Plan &amp; Elevation</figcaption></figure>
+<figure class="card zoom reveal"><img src="assets/project-06-sheet-10.jpg" alt="Millwork Wall with Niche — Elevation &amp; Section" loading="lazy"><figcaption>Millwork Wall with Niche — Elevation &amp; Section</figcaption></figure>
+<figure class="card zoom reveal"><img src="assets/project-06-sheet-11.jpg" alt="Millwork Wall with Stone Cladding — Elevation &amp; Section" loading="lazy"><figcaption>Millwork Wall with Stone Cladding — Elevation &amp; Section</figcaption></figure>
+</div>
+  <h3 class="gallery-title reveal">Details &amp; Coordination</h3>
+<div class="grid ">
+<figure class="card zoom reveal"><img src="assets/project-06-sheet-7.jpg" alt="Front Area Ceiling Layout &amp; Pot Light Coordination" loading="lazy"><figcaption>Front Area Ceiling Layout &amp; Pot Light Coordination</figcaption></figure>
+<figure class="card zoom reveal"><img src="assets/project-06-sheet-8.jpg" alt="Front Area Sections &amp; Cove Detail" loading="lazy"><figcaption>Front Area Sections &amp; Cove Detail</figcaption></figure>
+<figure class="card zoom reveal"><img src="assets/project-06-sheet-9.jpg" alt="Reception Counter — Construction Sections" loading="lazy"><figcaption>Reception Counter — Construction Sections</figcaption></figure>
+<figure class="card zoom reveal"><img src="assets/project-06-sheet-12.jpg" alt="Millwork MW-1 — Elevation, Section &amp; Plan" loading="lazy"><figcaption>Millwork MW-1 — Elevation, Section &amp; Plan</figcaption></figure>
 <figure class="card zoom reveal"><img src="assets/project-06-sheet-6.jpg" alt="Front Area 3D View" loading="lazy"><figcaption>Front Area 3D View</figcaption></figure>
 </div>
 
-  <div class="details glass reveal"><h3>Project details</h3><dl><div><dt>Scope</dt><dd>Commercial healthcare interior — reception and front area, waiting, and clinical support spaces, shown through key sheets from the full construction set.</dd></div><div><dt>Software used</dt><dd>AutoCAD · SketchUp</dd></div><div><dt>My responsibilities</dt><dd>Construction documentation and drawing production as part of the design team, across plans, ceiling, finishes and elevations.</dd></div><div><dt>Design challenge</dt><dd>Coordinating construction, reflected ceiling, floor finishes and reception millwork so a busy clinical space reads calm and welcoming.</dd></div><div><dt>Deliverables</dt><dd>Six curated sheets from the 52-sheet set: construction plan, reflected ceiling plan, floor finish plan, front-area elevations, reception counter plan and elevation, front-area 3D view.</dd></div><div><dt>Outcome</dt><dd>A complete, coordinated drawing package for a healthcare interior, from plan to front-area visualisation.</dd></div></dl></div>
+  <div class="details glass reveal"><h3>Project details</h3><dl><div><dt>Scope</dt><dd>Commercial healthcare interior — reception and front area, waiting, and clinical support spaces, shown through key sheets from the full construction set.</dd></div><div><dt>Software used</dt><dd>AutoCAD · SketchUp</dd></div><div><dt>My responsibilities</dt><dd>Construction documentation and drawing production as part of the design team, across plans, ceiling, finishes and elevations.</dd></div><div><dt>Design challenge</dt><dd>Coordinating construction, reflected ceiling, floor finishes and reception millwork so a busy clinical space reads calm and welcoming.</dd></div><div><dt>Deliverables</dt><dd>Twelve selected sheets from the 52-sheet package: construction, reflected ceiling and floor-finish plans; front-area and millwork elevations; reception counter plan, elevations and construction sections; ceiling layout and cove details; millwork sections; front-area 3D view.</dd></div><div><dt>Outcome</dt><dd>A complete, coordinated drawing package for a healthcare interior, from plan to front-area visualisation.</dd></div></dl></div>
 </div>
 </section>
 <section id="process">
@@ -503,7 +534,7 @@ h2.in::after,.contact-card h2::after{transform:scaleX(1)}
     <p class="loc">Hamilton / Toronto, Ontario</p>
     <p class="lede" style="margin:1.2rem auto 0">Kitchens, bathrooms, whole-home interiors and light-commercial spaces across Toronto and the GTA.</p>
     <a class="contact-mail" href="mailto:varunreddypashya@gmail.com">varunreddypashya@gmail.com</a>
-    <div class="contact-ctas"><a class="btn" href="mailto:varunreddypashya@gmail.com?subject=Project%20inquiry">Discuss a Project</a><a class="btn ghost" href="#projects">View My Projects</a></div>
+    <div class="contact-ctas"><a class="btn" href="mailto:varunreddypashya@gmail.com?subject=Project%20inquiry">Discuss a Project</a><a class="btn ghost" href="Varun_Reddy_Pashya_Portfolio.pdf" download>Download Portfolio PDF</a><a class="btn ghost" href="#projects">View My Projects</a></div>
   </div>
   <p class="credit reveal">Drawings and renders shown are from projects Varun worked on as part of the design team.</p>
 </div>
@@ -722,6 +753,15 @@ h2.in::after,.contact-card h2::after{transform:scaleX(1)}
   document.querySelectorAll(".index-row").forEach(function(el){ tilt(el, 1.4, " translateX(8px)"); });
   var pz = document.querySelector(".portrait-zone");
   if (pz) tilt(pz, 3.2);
+})();
+</script>
+<script>
+(function(){var c=document.getElementById('compare03');if(!c)return;var drag=false;
+function set(x){var r=c.getBoundingClientRect();var pos=Math.max(2,Math.min(98,(x-r.left)/r.width*100));c.style.setProperty('--pos',pos+'%');c.setAttribute('aria-valuenow',Math.round(pos));}
+c.addEventListener('pointerdown',function(e){drag=true;c.setPointerCapture(e.pointerId);set(e.clientX);});
+c.addEventListener('pointermove',function(e){if(drag)set(e.clientX);});
+['pointerup','pointercancel'].forEach(function(ev){c.addEventListener(ev,function(){drag=false;});});
+c.addEventListener('keydown',function(e){var pos=parseFloat(c.getAttribute('aria-valuenow'))||50;if(e.key==='ArrowLeft'){pos-=4;}else if(e.key==='ArrowRight'){pos+=4;}else return;e.preventDefault();pos=Math.max(2,Math.min(98,pos));c.style.setProperty('--pos',pos+'%');c.setAttribute('aria-valuenow',Math.round(pos));});
 })();
 </script>
 </body>
