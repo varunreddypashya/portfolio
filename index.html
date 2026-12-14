@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Varun Reddy Pashya — Architectural &amp; Interior Designer | Toronto &amp; GTA</title>
-<meta name="description" content="Portfolio of Varun Reddy Pashya, architectural and interior designer specialising in kitchen, bath and whole-home design across Toronto and the GTA.">
+<title>Varun Reddy Pashya — Interior Designer | Kitchen &amp; Bath Specialist | Toronto &amp; GTA</title>
+<meta name="description" content="Portfolio of Varun Reddy Pashya — Interior Designer, Kitchen &amp; Bath Specialist, 3D Visualization &amp; Construction Documentation across Toronto and the GTA. Interior Design. Technical Precision. Construction-Ready Results.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -136,8 +136,35 @@ footer{padding:2.6rem 0 3.2rem;border-top:1px solid var(--glass-border-soft)}
 .lb-close{top:26px;right:26px}.lb-prev{left:26px;top:50%;transform:translateY(-50%)}.lb-next{right:26px;top:50%;transform:translateY(-50%)}
 .lb-prev:hover{transform:translateY(-50%) scale(1.08)}.lb-next:hover{transform:translateY(-50%) scale(1.08)}
 @media(max-width:980px){.hero-grid,.about-grid{grid-template-columns:1fr;gap:3rem}.expertise,.process-grid{grid-template-columns:repeat(2,1fr)}.grid,.grid.four{grid-template-columns:repeat(2,1fr)}.portrait-chip{left:6px}}
-@media(max-width:640px){section{padding:4.8rem 0}.nav-links{gap:1.1rem;font-size:.7rem}.monogram{font-size:1.1rem}.grid,.grid.two,.grid.four,.expertise,.process-grid,.cred-grid{grid-template-columns:1fr}.index-row{grid-template-columns:52px 1fr auto;padding:1.1rem 1.2rem;gap:1rem}.index-row .where{display:none}.proj-head{grid-template-columns:1fr;gap:.4rem}.contact-card{padding:2.6rem 1.6rem}.lightbox{padding:4rem 1rem}.lb-prev{left:10px}.lb-next{right:10px}.stat{min-width:104px;padding:.9rem 1.1rem}}
+@media(max-width:640px){section{padding:4.8rem 0}.nav-links{gap:.85rem;font-size:.64rem;letter-spacing:.14em}nav{padding:.65rem 1rem}.monogram{font-size:1.1rem}.grid,.grid.two,.grid.four,.expertise,.process-grid,.cred-grid{grid-template-columns:1fr}.index-row{grid-template-columns:52px 1fr auto;padding:1.1rem 1.2rem;gap:1rem}.index-row .where{display:none}.proj-head{grid-template-columns:1fr;gap:.4rem}.contact-card{padding:2.6rem 1.6rem}.lightbox{padding:4rem 1rem}.lb-prev{left:10px}.lb-next{right:10px}.stat{min-width:104px;padding:.9rem 1.1rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}.marquee-track{animation:none}}
+
+.hero{overflow:hidden;isolation:isolate}
+.hero-bg{position:absolute;inset:0;z-index:-1;overflow:hidden}
+.hero-bg img{width:100%;height:100%;object-fit:cover;object-position:center;transform:scale(1.06);animation:heroZoom 26s ease-in-out infinite alternate}
+@keyframes heroZoom{from{transform:scale(1.06)}to{transform:scale(1.14)}}
+.hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(18,16,14,.92) 8%,rgba(18,16,14,.78) 42%,rgba(18,16,14,.45) 72%,rgba(18,16,14,.62)),linear-gradient(180deg,rgba(18,16,14,.55),transparent 30%,transparent 62%,rgba(18,16,14,.88))}
+.hero .lede{color:rgba(244,239,232,.88)}
+.tagline{font-family:var(--serif);font-style:italic;font-size:clamp(1.35rem,2.4vw,1.9rem);color:var(--cream);margin-top:1.1rem;text-shadow:0 2px 18px rgba(0,0,0,.65)}
+.tagline em{color:var(--brass2)}
+.role{font-family:var(--sans);font-style:normal;font-size:.86rem;font-weight:500;letter-spacing:.22em;text-transform:uppercase;line-height:1.9;margin-top:.9rem}
+.details{margin-top:2.6rem;padding:2rem 2.2rem}
+.details h3{font-family:var(--serif);font-style:italic;font-size:1.7rem;margin-bottom:1.1rem;color:var(--brass2)}
+.light .details h3{color:var(--brass)}
+.details dl{display:grid;grid-template-columns:1fr 1fr;gap:1.15rem 2.6rem}
+.details dt{font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;color:var(--brass2);margin-bottom:.25rem}
+.light .details dt{color:var(--brass)}
+.details dd{font-size:.98rem;color:var(--cream-dim)}
+.light .details dd{color:rgba(24,22,20,.78)}
+.proj-hero.cover-crop{aspect-ratio:16/9}
+.proj-hero.cover-crop img{position:absolute;width:303%;max-width:none;height:auto;aspect-ratio:auto;left:-5.5%;top:-205%;transition:none}
+.proj-hero.cover-crop:hover img{transform:none}
+.proj-hero.cover-trim img{transform:scale(1.14);transform-origin:left center}
+.proj-hero.cover-trim:hover img{transform:scale(1.17)}
+.contact-mail{display:inline-block;margin-top:1.4rem;font-size:1.05rem;letter-spacing:.06em;color:var(--brass2);border-bottom:1px solid rgba(201,169,110,.5);padding-bottom:.15rem}
+.contact-ctas{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;margin-top:2rem}
+footer .foot span:nth-child(2){text-transform:none;letter-spacing:.06em}
+@media(max-width:760px){.details dl{grid-template-columns:1fr}.details{padding:1.6rem 1.4rem}.hero-bg::after{background:linear-gradient(180deg,rgba(18,16,14,.82),rgba(18,16,14,.72) 55%,rgba(18,16,14,.9))}}
 </style>
 </head>
 <body>
@@ -148,13 +175,15 @@ footer{padding:2.6rem 0 3.2rem;border-top:1px solid var(--glass-border-soft)}
   <div class="nav-links"><a href="#about">About</a><a href="#projects">Projects</a><a href="#process">Process</a><a href="#contact">Contact</a></div>
 </nav>
 <header class="hero" id="top">
+  <div class="hero-bg" aria-hidden="true"><img src="assets/project-02-kitchen-render.jpg" alt=""></div>
   <div class="wrap hero-grid">
     <div class="reveal in">
       <p class="eyebrow">Portfolio · Toronto &amp; the GTA</p>
       <h1>Varun Reddy<br><em>Pashya</em></h1>
-      <p class="role">Architectural &amp; Interior Designer</p>
+      <p class="tagline">Interior Design. <em>Technical Precision.</em> Construction-Ready Results.</p>
+      <p class="role">Interior Designer | Kitchen &amp; Bath Specialist | 3D Visualization &amp; Construction Documentation</p>
       <p class="lede">Kitchen and bath design specialist crafting warm, precise, build-ready interiors — from first site measure and space plan to cabinetry schedules, photorealistic renders and construction drawings.</p>
-      <div class="hero-ctas"><a class="btn" href="#projects">View selected work</a><a class="btn ghost" href="#about">About me</a></div>
+      <div class="hero-ctas"><a class="btn" href="#projects">View My Projects</a><a class="btn ghost" href="#contact">Discuss a Project</a></div>
       <div class="stats">
         <div class="stat glass"><b>5+</b><span>Years designing</span></div>
         <div class="stat glass"><b>6</b><span>Featured projects</span></div>
@@ -224,13 +253,15 @@ footer{padding:2.6rem 0 3.2rem;border-top:1px solid var(--glass-border-soft)}
       <p class="scope">A custom kitchen for a private residence in Brampton, developed from measured plan and elevations through a full cabinetry and appliance schedule. SketchUp modelling and final renders let the clients approve every finish before fabrication began.</p>
     </div>
   </div>
-  <div class="proj-hero zoom reveal" data-cap="Custom kitchen, Brampton — final render"><img src="assets/project-01.jpg" alt="Custom kitchen, Brampton — final render" loading="lazy"></div>
+  <div class="proj-hero cover-crop zoom reveal" data-cap="Custom kitchen, Brampton — final render"><img src="assets/project-01-sheet-3.jpg" alt="Custom kitchen, Brampton — final render" loading="lazy"></div>
   <h3 class="gallery-title reveal">Design Sheets &amp; Renders</h3>
 <div class="grid ">
 <figure class="card zoom reveal"><img src="assets/project-01-sheet-1.jpg" alt="Plan &amp; elevation" loading="lazy"><figcaption>Plan &amp; elevation</figcaption></figure>
 <figure class="card zoom reveal"><img src="assets/project-01-sheet-2.jpg" alt="Elevations, cabinetry schedule &amp; appliance specs" loading="lazy"><figcaption>Elevations, cabinetry schedule &amp; appliance specs</figcaption></figure>
 <figure class="card zoom reveal"><img src="assets/project-01-sheet-3.jpg" alt="SketchUp model, final renders &amp; work in progress" loading="lazy"><figcaption>SketchUp model, final renders &amp; work in progress</figcaption></figure>
 </div>
+
+  <div class="details glass-light reveal"><h3>Project details</h3><dl><div><dt>Scope</dt><dd>Custom kitchen design for a private residence — layout, cabinetry and finishes from measured plan to final render.</dd></div><div><dt>Software used</dt><dd>AutoCAD · SketchUp · 2020 Design / Mozaik · Lumion / Enscape</dd></div><div><dt>My responsibilities</dt><dd>Space planning, cabinetry layout and elevations, appliance specification, 3D modelling and rendering as part of the design team.</dd></div><div><dt>Design challenge</dt><dd>Balancing a full-height cabinetry wall and island seating with clear work zones around cooking, sink and refrigeration.</dd></div><div><dt>Deliverables</dt><dd>Plan and elevations; cabinetry and appliance schedule; SketchUp model and final renders.</dd></div><div><dt>Outcome</dt><dd>A bright, classic white kitchen with a marble-look island, approved from renders before fabrication and shown in progress on site.</dd></div></dl></div>
 </div>
 </section>
 <section class="project" id="project-02">
@@ -278,6 +309,8 @@ footer{padding:2.6rem 0 3.2rem;border-top:1px solid var(--glass-border-soft)}
 <figure class="card zoom reveal"><img src="assets/project-02-site-bath.jpg" alt="Washroom rough-in" loading="lazy"><figcaption>Washroom rough-in</figcaption></figure>
 <figure class="card zoom reveal"><img src="assets/project-02-site-room.jpg" alt="Framing &amp; layout on site" loading="lazy"><figcaption>Framing &amp; layout on site</figcaption></figure>
 </div>
+
+  <div class="details glass reveal"><h3>Project details</h3><dl><div><dt>Scope</dt><dd>Whole-house interior design including a legal basement suite — exterior, main and upper floors, washrooms, basement and porch.</dd></div><div><dt>Software used</dt><dd>AutoCAD · SketchUp · Lumion / Enscape / D5 Render</dd></div><div><dt>My responsibilities</dt><dd>Floor planning, elevations and furniture plans, room-by-room 3D modelling and rendering, and design documentation as part of the design team.</dd></div><div><dt>Design challenge</dt><dd>Making one coherent interior across every floor while resolving the legal basement, staircase, washrooms and media spaces within a single plan.</dd></div><div><dt>Deliverables</dt><dd>Proposed floor plans and cross-section; elevations and furniture plans; exterior and interior renders; 3D floor plans; site-progress record.</dd></div><div><dt>Outcome</dt><dd>A unified whole-home design carried from drawings and renders into construction, documented from demolition through framing.</dd></div></dl></div>
 </div>
 </section>
 <section class="project light" id="project-03">
@@ -291,13 +324,15 @@ footer{padding:2.6rem 0 3.2rem;border-top:1px solid var(--glass-border-soft)}
       <p class="scope">A custom kitchen for a private residence in Toronto, modelled in SketchUp and rendered photorealistically so layout, cabinetry and finishes could be refined before ordering. The final photographs show the completed room matching the approved design.</p>
     </div>
   </div>
-  <div class="proj-hero zoom reveal" data-cap="Custom kitchen, Toronto — final render"><img src="assets/project-03.jpg" alt="Custom kitchen, Toronto — final render" loading="lazy"></div>
+  <div class="proj-hero cover-trim zoom reveal" data-cap="Custom kitchen, Toronto — final render"><img src="assets/project-03.jpg" alt="Custom kitchen, Toronto — final render" loading="lazy"></div>
   <h3 class="gallery-title reveal">Model, Renders &amp; Completion</h3>
 <div class="grid ">
 <figure class="card zoom reveal"><img src="assets/project-03-sheet-1.jpg" alt="SketchUp 3D model" loading="lazy"><figcaption>SketchUp 3D model</figcaption></figure>
 <figure class="card zoom reveal"><img src="assets/project-03-sheet-2.jpg" alt="3D renders" loading="lazy"><figcaption>3D renders</figcaption></figure>
 <figure class="card zoom reveal"><img src="assets/project-03-sheet-3.jpg" alt="Final completed kitchen" loading="lazy"><figcaption>Final completed kitchen</figcaption></figure>
 </div>
+
+  <div class="details glass-light reveal"><h3>Project details</h3><dl><div><dt>Scope</dt><dd>Custom kitchen design for a private residence — layout, cabinetry, island and finishes, modelled and rendered before ordering.</dd></div><div><dt>Software used</dt><dd>SketchUp · AutoCAD · 2020 Design / Mozaik · Lumion / Enscape</dd></div><div><dt>My responsibilities</dt><dd>Cabinetry layout, 3D modelling and photorealistic rendering as part of the design team, refining the design with the clients before order.</dd></div><div><dt>Design challenge</dt><dd>Contrasting dark textured island and base cabinetry with bright uppers and stone counters without losing light or storage.</dd></div><div><dt>Deliverables</dt><dd>SketchUp 3D model; 3D renders; completed-kitchen photography.</dd></div><div><dt>Outcome</dt><dd>A finished kitchen that matches the approved renders — proof of the design-to-delivery process.</dd></div></dl></div>
 </div>
 </section>
 <section class="project" id="project-04">
@@ -311,12 +346,14 @@ footer{padding:2.6rem 0 3.2rem;border-top:1px solid var(--glass-border-soft)}
       <p class="scope">A four-piece washroom redesign for a private residence in Oakville, documented from the existing pre-demolition condition through plan and 3D model. Renders resolved the vanity, bathing and shower zones within the existing footprint.</p>
     </div>
   </div>
-  <div class="proj-hero zoom reveal" data-cap="Four-piece washroom, Oakville — render"><img src="assets/project-04.jpg" alt="Four-piece washroom, Oakville — render" loading="lazy"></div>
+  <div class="proj-hero cover-trim zoom reveal" data-cap="Four-piece washroom, Oakville — render"><img src="assets/project-04.jpg" alt="Four-piece washroom, Oakville — render" loading="lazy"></div>
   <h3 class="gallery-title reveal">Design Sheets &amp; Renders</h3>
 <div class="grid two">
 <figure class="card zoom reveal"><img src="assets/project-04-sheet-1.jpg" alt="Before demolition, plan &amp; 3D model" loading="lazy"><figcaption>Before demolition, plan &amp; 3D model</figcaption></figure>
 <figure class="card zoom reveal"><img src="assets/project-04-sheet-2.jpg" alt="3D renders" loading="lazy"><figcaption>3D renders</figcaption></figure>
 </div>
+
+  <div class="details glass reveal"><h3>Project details</h3><dl><div><dt>Scope</dt><dd>Four-piece washroom redesign for a private residence, documented from existing condition to rendered proposal.</dd></div><div><dt>Software used</dt><dd>AutoCAD · SketchUp · Lumion / Enscape</dd></div><div><dt>My responsibilities</dt><dd>Existing-condition documentation, space planning, 3D modelling and rendering as part of the design team.</dd></div><div><dt>Design challenge</dt><dd>Fitting vanity, bathing and shower zones comfortably within the existing footprint while keeping the room calm and uncluttered.</dd></div><div><dt>Deliverables</dt><dd>Pre-demolition record; plan; 3D model; 3D renders.</dd></div><div><dt>Outcome</dt><dd>A serene marble-and-oak washroom design, resolved in plan and render before demolition.</dd></div></dl></div>
 </div>
 </section>
 <section class="project light" id="project-05">
@@ -330,11 +367,13 @@ footer{padding:2.6rem 0 3.2rem;border-top:1px solid var(--glass-border-soft)}
       <p class="scope">A blue-and-white custom kitchen for a private residence in Scarborough, presented through 3D model views that test the two-tone cabinetry palette from every angle. The design balances a classic shaker profile with a fresh, high-contrast finish scheme.</p>
     </div>
   </div>
-  <div class="proj-hero zoom reveal" data-cap="Custom kitchen, Scarborough — blue &amp; white render"><img src="assets/project-05.jpg" alt="Custom kitchen, Scarborough — blue &amp; white render" loading="lazy"></div>
+  <div class="proj-hero cover-trim zoom reveal" data-cap="Custom kitchen, Scarborough — blue &amp; white render"><img src="assets/project-05.jpg" alt="Custom kitchen, Scarborough — blue &amp; white render" loading="lazy"></div>
   <h3 class="gallery-title reveal">3D Model Views</h3>
 <div class="grid two">
 <figure class="card zoom reveal"><img src="assets/project-05-sheet-1.jpg" alt="Blue-and-white kitchen — 3D model views" loading="lazy"><figcaption>Blue-and-white kitchen — 3D model views</figcaption></figure>
 </div>
+
+  <div class="details glass-light reveal"><h3>Project details</h3><dl><div><dt>Scope</dt><dd>Blue-and-white custom kitchen for a private residence, presented through 3D model views of the two-tone cabinetry scheme.</dd></div><div><dt>Software used</dt><dd>SketchUp · AutoCAD · 2020 Design / Mozaik</dd></div><div><dt>My responsibilities</dt><dd>Cabinetry layout and 3D modelling as part of the design team, testing the colour palette from multiple viewpoints.</dd></div><div><dt>Design challenge</dt><dd>Pairing a classic shaker profile with a bold blue-and-white palette and brass detailing so the contrast feels timeless, not trendy.</dd></div><div><dt>Deliverables</dt><dd>3D model views of the full kitchen, island and appliance wall.</dd></div><div><dt>Outcome</dt><dd>A confident two-tone kitchen design the clients could evaluate from every angle before committing.</dd></div></dl></div>
 </div>
 </section>
 <section class="project" id="project-06">
@@ -358,6 +397,8 @@ footer{padding:2.6rem 0 3.2rem;border-top:1px solid var(--glass-border-soft)}
 <figure class="card zoom reveal"><img src="assets/project-06-sheet-5.jpg" alt="Reception Counter — Plan &amp; Elevation" loading="lazy"><figcaption>Reception Counter — Plan &amp; Elevation</figcaption></figure>
 <figure class="card zoom reveal"><img src="assets/project-06-sheet-6.jpg" alt="Front Area 3D View" loading="lazy"><figcaption>Front Area 3D View</figcaption></figure>
 </div>
+
+  <div class="details glass reveal"><h3>Project details</h3><dl><div><dt>Scope</dt><dd>Commercial healthcare interior — reception and front area, waiting, and clinical support spaces, shown through key sheets from the full construction set.</dd></div><div><dt>Software used</dt><dd>AutoCAD · SketchUp</dd></div><div><dt>My responsibilities</dt><dd>Construction documentation and drawing production as part of the design team, across plans, ceiling, finishes and elevations.</dd></div><div><dt>Design challenge</dt><dd>Coordinating construction, reflected ceiling, floor finishes and reception millwork so a busy clinical space reads calm and welcoming.</dd></div><div><dt>Deliverables</dt><dd>Six curated sheets from the 52-sheet set: construction plan, reflected ceiling plan, floor finish plan, front-area elevations, reception counter plan and elevation, front-area 3D view.</dd></div><div><dt>Outcome</dt><dd>A complete, coordinated drawing package for a healthcare interior, from plan to front-area visualisation.</dd></div></dl></div>
 </div>
 </section>
 <section id="process">
@@ -379,6 +420,8 @@ footer{padding:2.6rem 0 3.2rem;border-top:1px solid var(--glass-border-soft)}
     <h2>Let&rsquo;s design your<br><em>next room</em></h2>
     <p class="loc">Hamilton / Toronto, Ontario</p>
     <p class="lede" style="margin:1.2rem auto 0">Kitchens, bathrooms, whole-home interiors and light-commercial spaces across Toronto and the GTA.</p>
+    <a class="contact-mail" href="mailto:varunreddypashya@gmail.com">varunreddypashya@gmail.com</a>
+    <div class="contact-ctas"><a class="btn" href="mailto:varunreddypashya@gmail.com?subject=Project%20inquiry">Discuss a Project</a><a class="btn ghost" href="#projects">View My Projects</a></div>
   </div>
   <p class="credit reveal">Drawings and renders shown are from projects Varun worked on as part of the design team.</p>
 </div>
@@ -386,7 +429,7 @@ footer{padding:2.6rem 0 3.2rem;border-top:1px solid var(--glass-border-soft)}
 <footer>
   <div class="wrap foot">
     <span>Varun Reddy Pashya</span>
-    <span>Architectural &amp; Interior Designer</span>
+    <span>Interior Designer | Kitchen &amp; Bath Specialist</span>
     <span>Hamilton / Toronto, Ontario</span>
   </div>
 </footer>
